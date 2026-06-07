@@ -1,0 +1,39 @@
+# 构建产物
+build/
+*.o
+*.a
+*.so
+*.exe
+*.out
+
+# 可执行文件（按模块）
+basic/*/build/
+advanced/build/
+
+# 文件系统镜像
+*.img
+*.bin
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# 实验中间结果
+advanced/results/*.csv
+advanced/results/*.png
+!advanced/results/.gitkeep
+
+# 报告与文档（不推送）
+report/
+docs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
