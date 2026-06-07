@@ -26,9 +26,7 @@
 - [快速开始](#快速开始)
 - [构建与运行](#构建与运行)
 - [技术栈](#技术栈)
-- [实验报告](#实验报告)
 - [参考资料](#参考资料)
-- [许可](#许可)
 
 ---
 
@@ -340,18 +338,6 @@ cd advanced            && make demo    # 性能评估 + 绘图
 | 平台 | TencentOS Server 4.4 (内核 5.4) / 通用 Linux |
 | 编译选项 | `-std=c11 -Wall -Wextra -O2` (零警告) |
 
----
-
-## 实验报告
-
-完整课程设计报告见 [`report/实验报告.md`](report/实验报告.md)，包含：
-
-- 各模块的**详细设计文档**与关键数据结构
-- 算法对比数据表与 **ASCII 甘特图**
-- 扩展部分的完整实验数据与 6 张对比图表
-- 工程实践经验总结与改进方向
-
----
 
 ## 参考资料
 
@@ -361,16 +347,3 @@ cd advanced            && make demo    # 性能评估 + 绘图
 4. C. L. Liu, J. W. Layland. "Scheduling Algorithms for Multiprogramming in a Hard-Real-Time Environment". *J. ACM*, 1973.
 5. Linux Kernel CFS Documentation: [sched-design-CFS.txt](https://www.kernel.org/doc/Documentation/scheduler/sched-design-CFS.txt)
 
----
-
-## 许可
-
-本项目为**单人独立完成**的课程设计项目，包含全部代码、设计、文档与实验。
-
-代码仓库：[GitHub](https://github.com/<username>/OS-CourseDesign) · 分支：`main`
-
----
-
-<p align="center">
-  <sub>© 2026 黄烁韩 · 操作系统课程设计 · 广东工业大学</sub>
-</p>
